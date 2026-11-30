@@ -1,0 +1,31 @@
+# Core Data & ML Pipeline (Google Colab / Offline Training)
+
+pandas
+
+numpy
+
+scikit-learn
+
+imbalanced-learn
+
+lightgbm
+
+shap
+
+joblib
+
+
+
+# Web Microservice & Interactive Dashboard (Local Serving)
+
+fastapi
+
+uvicorn
+
+pydantic
+
+streamlit
+
+matplotlib
+
+requests
